@@ -34,8 +34,9 @@ DOMAIN-SUFFIX,apps.apple.com
 DOMAIN-SUFFIX,itunes.apple.com
 DOMAIN-SUFFIX,itunes.com
 DOMAIN-SUFFIX,lookup-api.apple.com
-DOMAIN-SUFFIX,apple.com
+DOMAIN-SUFFIX,apple-relay.apple.com
 
+DOMAIN,auth.openai.com
 DOMAIN-SUFFIX,tw
 DOMAIN-KEYWORD,google
 DOMAIN-SUFFIX,gstatic.com
