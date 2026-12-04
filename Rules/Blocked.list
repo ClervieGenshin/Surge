@@ -36,7 +36,10 @@ DOMAIN-SUFFIX,itunes.com
 DOMAIN-SUFFIX,lookup-api.apple.com
 DOMAIN-SUFFIX,apple-relay.apple.com
 
+# AI
 DOMAIN,auth.openai.com
+PROCESS-NAME,com.openai.chatgpt
+GEOSITE,openai
 DOMAIN-SUFFIX,tw
 DOMAIN-KEYWORD,google
 DOMAIN-SUFFIX,gstatic.com
