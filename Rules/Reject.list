@@ -25,3 +25,12 @@ DOMAIN-SUFFIX,api.douban.com
 DOMAIN-SUFFIX,cm.bilibili.com
 DOMAIN-SUFFIX,mcdn.bilivideo.cn
 DOMAIN,httpdns.bilivideo.com
+
+GEOSITE,category-ads-all
+DOMAIN-SUFFIX,mcdn.bilivideo.com
+DOMAIN,ad.zijieapi.com
+DOMAIN-REGEX,^ads.*\\.zijieapi\\.com$
+DOMAIN-REGEX,^p\\d+-ad-sign\\.byteimg\\.com$
+DOMAIN,fraud-detection.engine.miui.com
+DOMAIN,flash.sec.miui.com
+DOMAIN,dm.wo.com.cn
